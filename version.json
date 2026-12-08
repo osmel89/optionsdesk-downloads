@@ -1,10 +1,10 @@
 {
-  "version": "0.5.883",
-  "url": "https://github.com/osmel89/optionsdesk-downloads/releases/download/v0.5.883/OptionsDesk-Setup-0.5.883.exe",
-  "sha256": "0f21f494d0a5003c140f1328924c4e3ccddf258b9597fb1cd6936df39de378e8",
-  "publishedAt": "2026-11-19T21:53:26Z",
-  "notes": "0.5.883: Datos - cada tipo de dato de Tradier lleva su propia cuenta de cupo; si se llenan las velas, las cotizaciones y las cadenas de opciones siguen llegando y el precio en vivo puede reconectarse. 0.5.882: el motor de la nube revisa las 40 acciones fijas y las 20 mas seguidas entre todos los clientes; las demas de tu lista se siguen vigilando desde tu aplicacion.",
+  "version": "0.5.886",
+  "url": "https://github.com/osmel89/optionsdesk-downloads/releases/download/v0.5.886/OptionsDesk-Setup-0.5.886.exe",
+  "sha256": "1d6e59fd91cb983d8ad2a08e2f028c3e68239c003e1faf3d6b65882649a9e101",
+  "publishedAt": "2026-12-08T20:16:34Z",
+  "notes": "0.5.886: Aprobar ya no pide PIN - tus compras, ventas y cambios de configuracion se aprueban con un clic dentro de la app, y el primer arranque es mas corto. El asistente por voz sigue sin poder enviar ordenes: solo tu apruebas. Arreglado el panel de avisos al telefono en Configuracion (no leia el estado y el boton de prueba no respondia).",
   "channel": "stable",
-  "sig": "SUNAccSP3SkZ40Io07Gt/P9BA3SFEQmB/CYPDEcdZqDoruXYbbHBbMoxOh4JA/xvaFyVvoQ+S574ZscJeu/1DA==",
+  "sig": "lon+Smpfkj7jBPGyuihh6YGBA/n0Makmpm+9jixVqkPdMPtrHmaWptyuxe07VfwB8rpwFzoVOwIksMTVhYZoAg==",
   "sigKey": "oGwQsY6R"
 }
