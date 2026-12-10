@@ -1,10 +1,10 @@
 {
-  "version": "0.5.886",
-  "url": "https://github.com/osmel89/optionsdesk-downloads/releases/download/v0.5.886/OptionsDesk-Setup-0.5.886.exe",
-  "sha256": "1d6e59fd91cb983d8ad2a08e2f028c3e68239c003e1faf3d6b65882649a9e101",
-  "publishedAt": "2026-12-08T20:16:34Z",
-  "notes": "0.5.886: Aprobar ya no pide PIN - tus compras, ventas y cambios de configuracion se aprueban con un clic dentro de la app, y el primer arranque es mas corto. El asistente por voz sigue sin poder enviar ordenes: solo tu apruebas. Arreglado el panel de avisos al telefono en Configuracion (no leia el estado y el boton de prueba no respondia).",
+  "version": "0.5.887",
+  "url": "https://github.com/osmel89/optionsdesk-downloads/releases/download/v0.5.887/OptionsDesk-Setup-0.5.887.exe",
+  "sha256": "19804febb3ac6b80b992f530ece9b29023d9ef89ef7cc92a53623843fe695306",
+  "publishedAt": "2026-12-10T18:12:12Z",
+  "notes": "0.5.887: Arreglado el primer arranque - al pegar tu llave de Tradier y pulsar Guardar y entrar decia que el PIN debe ser de 6 a 8 digitos, un PIN que ya no existe y que ni siquiera se veia. Ahora pegas tu llave y entras.",
   "channel": "canary",
-  "sig": "h44FeAi0FJH0RmZM7tvkG5wZRhBM//0i2YFKP4L8yZVaY+nafOynLHzlz8Px6EpFv7sIBHkmAQH6pVSbBQPvBQ==",
+  "sig": "ZeS8prqcBupcbCoX3BAe334ofpg6kaxgBNUDuXhn2o7grWwNfjyi5/2HCI7oyGCIYANr6Snnl/0selPF09fCDw==",
   "sigKey": "oGwQsY6R"
 }
