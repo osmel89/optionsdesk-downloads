@@ -1,10 +1,10 @@
 {
-  "version": "0.5.887",
-  "url": "https://github.com/osmel89/optionsdesk-downloads/releases/download/v0.5.887/OptionsDesk-Setup-0.5.887.exe",
-  "sha256": "19804febb3ac6b80b992f530ece9b29023d9ef89ef7cc92a53623843fe695306",
-  "publishedAt": "2026-12-10T18:12:12Z",
-  "notes": "0.5.887: Arreglado el primer arranque - al pegar tu llave de Tradier y pulsar Guardar y entrar decia que el PIN debe ser de 6 a 8 digitos, un PIN que ya no existe y que ni siquiera se veia. Ahora pegas tu llave y entras.",
+  "version": "0.5.888",
+  "url": "https://github.com/osmel89/optionsdesk-downloads/releases/download/v0.5.888/OptionsDesk-Setup-0.5.888.exe",
+  "sha256": "af78922a068bbfdd21aed505390bd2ef50b7b13a6c03ecf1829610dee46fe4aa",
+  "notes": "Performance: UI assets cached+versioned (no 1.3 MB re-download per screen); watchlist table off the event loop (no 1-3 s stalls); minimized window now pauses polling on ALL screens.",
   "channel": "canary",
-  "sig": "ZeS8prqcBupcbCoX3BAe334ofpg6kaxgBNUDuXhn2o7grWwNfjyi5/2HCI7oyGCIYANr6Snnl/0selPF09fCDw==",
+  "publishedAt": "2026-12-11T14:51:01Z",
+  "sig": "jla4jCfRkPYDmKjFeAzVyqbwAViY7oIfsbdRq84OSOAHUrWcqCrGAzFK9Rk7AzfNkNkCkqAIRj11M+40urNzCw==",
   "sigKey": "oGwQsY6R"
 }
