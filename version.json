@@ -1,10 +1,10 @@
 {
-  "version": "0.5.891",
-  "url": "https://github.com/osmel89/optionsdesk-downloads/releases/download/v0.5.891/OptionsDesk-Setup-0.5.891.exe",
-  "sha256": "70e6b55780196ec2f044f895b5744db01208f4f9cb10755ab9f22c9e6da45156",
-  "notes": "Practice: full Wheel (cash-secured puts, assignment, covered calls); sold options show in positions with a Buy back button and a seller exit guide; Practice stops/targets are checked on thinly quoted contracts. Market screen: pre-open fixes (no false bearish bias, gainers/losers, stocks-only breadth, Intermarket today's move), Whales coverage label, half-day after-hours end.",
+  "version": "0.5.892",
+  "url": "https://github.com/osmel89/optionsdesk-downloads/releases/download/v0.5.892/OptionsDesk-Setup-0.5.892.exe",
+  "sha256": "127e05d93c37f3daeb5a88c85a0a792d5dc184dfbbdb912569ba8775a63d3747",
+  "notes": "Greeks in dollars next to every contract (Today, Signals, Execution, Market); open long options show greeks at the buy vs now, one line per contract, with an informational reading. Strategy ranking without repeats; conviction no longer reads Strong without a confirmed direction; scanner and projections fixes; fewer saved-candles notices.",
   "channel": "stable",
-  "publishedAt": "2026-12-24T06:37:36Z",
-  "sig": "XCB5spmhoaAKgv2AtNOswlUh2lWBOiyqCQEt/Q/qyi6KtxZUempZx3lz8BZepWj6cPX500z2gmzskQ7Yg9BZAg==",
+  "publishedAt": "2026-12-25T21:41:12Z",
+  "sig": "vAoU4dqaXSBVcblUuO0UtrquBd1LC+9WF96XrBBPg4XKXBmo5Tz6HdkBo98XbtN94d5HSkPnKQ47OKTFdT2ABQ==",
   "sigKey": "oGwQsY6R"
 }
