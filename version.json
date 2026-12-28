@@ -1,10 +1,10 @@
 {
-  "version": "0.5.892",
-  "url": "https://github.com/osmel89/optionsdesk-downloads/releases/download/v0.5.892/OptionsDesk-Setup-0.5.892.exe",
-  "sha256": "127e05d93c37f3daeb5a88c85a0a792d5dc184dfbbdb912569ba8775a63d3747",
-  "notes": "Greeks in dollars next to every contract (Today, Signals, Execution, Market); open long options show greeks at the buy vs now, one line per contract, with an informational reading. Strategy ranking without repeats; conviction no longer reads Strong without a confirmed direction; scanner and projections fixes; fewer saved-candles notices.",
+  "version": "0.5.893",
+  "url": "https://github.com/osmel89/optionsdesk-downloads/releases/download/v0.5.893/OptionsDesk-Setup-0.5.893.exe",
+  "sha256": "3c8438b39acd0bf2823c22ac80f6ab9c6d96f020e30c5560989905c17ba998a1",
+  "notes": "New in Market: Opening brief (8 names to watch at the open with side, reasons and what invalidates them), follow-up after the bell (confirmed / invalidated) and the market-open movers list. Read-only, educational.",
   "channel": "stable",
-  "publishedAt": "2026-12-25T21:41:12Z",
-  "sig": "vAoU4dqaXSBVcblUuO0UtrquBd1LC+9WF96XrBBPg4XKXBmo5Tz6HdkBo98XbtN94d5HSkPnKQ47OKTFdT2ABQ==",
+  "publishedAt": "2026-12-28T15:45:08Z",
+  "sig": "5bwMjSJnk6I7znssyDXJgIMKAGD+bIf0hU/MwUIuQ1SrQgyIHy4wI+8+qh4YtpyLlB/1e0GvlYx4TnnYEkjjBg==",
   "sigKey": "oGwQsY6R"
 }
