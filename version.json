@@ -1,10 +1,10 @@
 {
-  "version": "0.5.893",
-  "url": "https://github.com/osmel89/optionsdesk-downloads/releases/download/v0.5.893/OptionsDesk-Setup-0.5.893.exe",
-  "sha256": "3c8438b39acd0bf2823c22ac80f6ab9c6d96f020e30c5560989905c17ba998a1",
-  "notes": "New in Market: Opening brief (8 names to watch at the open with side, reasons and what invalidates them), follow-up after the bell (confirmed / invalidated) and the market-open movers list. Read-only, educational.",
+  "version": "0.5.894",
+  "url": "https://github.com/osmel89/optionsdesk-downloads/releases/download/v0.5.894/OptionsDesk-Setup-0.5.894.exe",
+  "sha256": "0664243ee6912fcba3815bd2e76be6f7d09d962014c9cb1d1819b29dff267428",
+  "notes": "New in Market: Matches. A card that crosses the Opening brief, the Quantitative reading and the Fast reading and puts on top the names that appear in more than one list on the same side, with confirmation time, contract spread and market tide. Read-only, educational.",
   "channel": "stable",
-  "publishedAt": "2026-12-28T15:45:08Z",
-  "sig": "5bwMjSJnk6I7znssyDXJgIMKAGD+bIf0hU/MwUIuQ1SrQgyIHy4wI+8+qh4YtpyLlB/1e0GvlYx4TnnYEkjjBg==",
+  "publishedAt": "2026-12-30T00:19:33Z",
+  "sig": "G2c4bg3ccn21IC8l1rdDXf6tpOUnLnUNOxgoHOVFJINoPEYUl+BEnsRnQyhPXO7l64MeYYDuNkRV/8E4+N0cDA==",
   "sigKey": "oGwQsY6R"
 }
