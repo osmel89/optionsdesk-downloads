@@ -1,10 +1,10 @@
 {
-  "version": "0.5.894",
-  "url": "https://github.com/osmel89/optionsdesk-downloads/releases/download/v0.5.894/OptionsDesk-Setup-0.5.894.exe",
-  "sha256": "0664243ee6912fcba3815bd2e76be6f7d09d962014c9cb1d1819b29dff267428",
-  "notes": "New in Market: Matches. A card that crosses the Opening brief, the Quantitative reading and the Fast reading and puts on top the names that appear in more than one list on the same side, with confirmation time, contract spread and market tide. Read-only, educational.",
+  "version": "0.5.896",
+  "url": "https://github.com/osmel89/optionsdesk-downloads/releases/download/v0.5.896/OptionsDesk-Setup-0.5.896.exe",
+  "sha256": "ae3940ea9b16a6a343f015a65b744569d91de8a0b463677f393fd5666dc6669e",
+  "notes": "Opening brief: new Market direction strip. SPY and QQQ are always on screen with their state (bullish, bearish or no direction), the level that decides it and the time of the last change; each card says whether it goes with or against the market. Information only, educational.",
   "channel": "stable",
-  "publishedAt": "2026-12-30T00:19:33Z",
-  "sig": "G2c4bg3ccn21IC8l1rdDXf6tpOUnLnUNOxgoHOVFJINoPEYUl+BEnsRnQyhPXO7l64MeYYDuNkRV/8E4+N0cDA==",
+  "publishedAt": "2026-12-31T15:41:47Z",
+  "sig": "a21oP2JPswp7f1LpebN8J+N01DV9yVbw/yX5BJfTjWZ+J0fjOdNjo3rZtKuysjYBVn5Hdw8/tgOTK0ZGD1DlDQ==",
   "sigKey": "oGwQsY6R"
 }
